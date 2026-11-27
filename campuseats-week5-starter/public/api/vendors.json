@@ -1,0 +1,299 @@
+[
+  {
+    "id": "2419452-Nurfarisha-cafe",
+    "name": "Nurfarisha Cafe",
+    "location": "Mahallah Hafsah, Ground Floor",
+    "openHours": "7:00 am - 10:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2419452-m1",
+        "name": "Nasi Lemak Ayam Goreng",
+        "description": "Fried chicken with sambal and rice",
+        "price": 5.5,
+        "category": "Rice",
+        "available": true,
+        "popularity": 95
+      },
+      {
+        "id": "2419452-m2",
+        "name": "Fried Rice",
+        "description": "Fried rice with vegetables",
+        "price": 6.5,
+        "category": "Rice",
+        "available": true,
+        "popularity": 85
+      },
+      {
+        "id": "2419452-m3",
+        "name": "Chicken Burger",
+        "description": "Juicy chicken burger with lettuce and tomato",
+        "price": 4.5,
+        "category": "Burgers",
+        "available": false,
+        "popularity": 75
+      },
+      {
+        "id": "2419452-m4",
+        "name": "French Fries",
+        "description": "Crispy fried potatoes",
+        "price": 4.0,
+        "category": "Snacks",
+        "available": true,
+        "popularity": 80
+      },
+      {
+        "id": "2419452-m5",
+        "name": "Chicken Nuggets",
+        "description": "Crispy chicken pieces",
+        "price": 2.0,
+        "category": "Snacks",
+        "available": false,
+        "popularity": 60
+      },
+      {
+        "id": "2419452-m6",
+        "name": "Teh tarik",
+        "description": "Sweetened tea with milk",
+        "price": 2.5,
+        "category": "Drinks",
+        "available": true,
+        "popularity": 70
+      },
+      {
+        "id": "2419452-m7",
+        "name": "Iced Neslo",
+        "description": "Iced milo and coffee with milk",
+        "price": 3.5,
+        "category": "Drinks",
+        "available": true,
+        "popularity": 85
+      },
+      {
+        "id": "2419452-m8",
+        "name": "Choccolate Cake",
+        "description": "Rich chocolate cake",
+        "price": 4.5,
+        "category": "Desserts",
+        "available": false,
+        "popularity": 65
+      }
+    ]
+  },
+  {
+    "id": "kafe-aminah",
+    "name": "Kafe Mahallah Aminah",
+    "location": "Mahallah Aminah, Ground Floor",
+    "openHours": "8:00 am - 9:00 pm",
+    "isOpen": false,
+    "menu": [
+      {
+        "id": "ami-1",
+        "name": "Nasi Ayam Penyet",
+        "description": "Smashed fried chicken with sambal and rice",
+        "price": 9,
+        "category": "Rice",
+        "available": true,
+        "popularity": 90
+      },
+      {
+        "id": "ami-2",
+        "name": "Air Bandung",
+        "description": "Rose syrup with milk",
+        "price": 3,
+        "category": "Drinks",
+        "available": true,
+        "popularity": 85
+      }
+    ]
+  },
+  {
+    "id": "2418986-ika-kopiKAW",
+    "name": "Ika KopiKAW",
+    "location": "Mahallah Faruq, Ground Floor",
+    "openHours": "8:00 am - 9:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2418986-m1",
+        "name": "Kopi O",
+        "description": "Black coffee",
+        "price": 2.0,
+        "category": "Drinks",
+        "available": true,
+        "popularity": 85
+      },
+      {
+        "id": "2418986-m2",
+        "name": "Cuppoccino",
+        "description": "Espresso with steamed milk and foam",
+        "price": 4.5,
+        "category": "Drinks",
+        "available": true,
+        "popularity": 80
+      },
+      {
+        "id": "2418986-m3",
+        "name": "Caramel Macchiato",
+        "description": "Espresso with caramel syrup and steamed milk",
+        "price": 6.5,
+        "category": "Drinks",
+        "available": true,
+        "popularity": 75
+      }
+    ]
+  },
+  {
+    "id": "snackKing",
+    "name": "Snack King",
+    "location": "Mahallah Asiah, Ground Floor",
+    "openHours": "10:00 am - 10:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "snack-1",
+        "name": "Wedges",
+        "description": "Crispy potato wedges",
+        "price": 4.5,
+        "category": "Snacks",
+        "available": true,
+        "popularity": 80
+      },
+      {
+        "id": "snack-2",
+        "name": "Sausage Roll",
+        "description": "Grilled sausage wrapped in a soft bun",
+        "price": 3.5,
+        "category": "Snacks",
+        "available": true,
+        "popularity": 75
+      },
+      {
+        "id": "snack-3",
+        "name": "Waffle Chocolate",
+        "description": "Chocolate waffle with whipped cream",
+        "price": 5.5,
+        "category": "Desserts",
+        "available": true,
+        "popularity": 85
+      }
+    ]
+  },
+  {
+    "id": "2419452-stationery Heaven",
+    "name": "IIUM Stationery Heaven",
+    "location": "Mahallah Ali, Ground Floor",
+    "openHours": "8:00 am - 10:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2419452-s1",
+        "name": "A4 Notebook",
+        "description": "80-page ruled notebook",
+        "price": 4.5,
+        "category": "Books",
+        "available": true,
+        "popularity": 90
+      },
+      {
+        "id": "2419452-s2",
+        "name": "Graph Notebook",
+        "description": "Graph paper notebook for calculations",
+        "price": 5.0,
+        "category": "Books",
+        "available": true,
+        "popularity": 85
+      },
+      {
+        "id": "2419452-s3",
+        "name": "Blue Ball Pen",
+        "description": "Smooth-writing ball pen",
+        "price": 1.5,
+        "category": "Writing Tools",
+        "available": true,
+        "popularity": 80
+      },
+      {
+        "id": "2419452-s4",
+        "name": "Highlighter Set",
+        "description": "Pack of 4 colours",
+        "price": 8.9,
+        "category": "Writing Tools",
+        "available": true,
+        "popularity": 75
+      },
+      {
+        "id": "2419452-s5",
+        "name": "Stapler",
+        "description": "Medium-size office stapler",
+        "price": 7.5,
+        "category": "Office Supplies",
+        "available": true,
+        "popularity": 70
+      },
+      {
+        "id": "2419452-s6",
+        "name": "Staple Refill",
+        "description": "1000 staples pack",
+        "price": 2.5,
+        "category": "Office Supplies",
+        "available": true,
+        "popularity": 65
+      }
+    ]
+  },
+  {
+    "id": "2419452-fashion",
+    "name": "Campus Fashion",
+    "location": "Mahallah Maryam, Ground Floor",
+    "openHours": "10:00 am - 11:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2419452-f1",
+        "name": "IIUM T-Shirt",
+        "description": "Cotton T-shirt with IIUM design",
+        "price": 25.0,
+        "category": "Clothing",
+        "popularity": 90,
+        "available": true
+      },
+      {
+        "id": "2419452-f2",
+        "name": "Jacket",
+        "description": "Comfortable campus jacket",
+        "price": 45.0,
+        "category": "Clothing",
+        "popularity": 87,
+        "available": true
+      },
+      {
+        "id": "2419452-f3",
+        "name": "Canvas Tote Bag",
+        "description": "Reusable tote bag",
+        "price": 12.0,
+        "category": "Accessories",
+        "popularity": 84,
+        "available": true
+      },
+      {
+        "id": "2419452-f5",
+        "name": "Keychain",
+        "description": "IIUM logo keychain",
+        "price": 5.0,
+        "category": "Souvenirs",
+        "popularity": 62,
+        "available": true
+      },
+      {
+        "id": "2419452-f6",
+        "name": "Sticker Pack",
+        "description": "Student life sticker collection",
+        "price": 4.0,
+        "category": "Souvenirs",
+        "popularity": 58,
+        "available": true
+      }
+    ]
+  }
+]
