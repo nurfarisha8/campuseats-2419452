@@ -6,8 +6,8 @@ import { Loading, ErrorMessage } from "../components/Status.jsx";
 
 function VendorPage() {
   const { id } = useParams();
-  const { vendor, menu, loading, error } = useVendor(id);
   const [sortBy, setSortBy] = useState("default");
+  const { vendor, menu, loading, error } = useVendor(id, sortBy);
 
   if (loading) return <Loading />;
   if (error)
@@ -22,23 +22,12 @@ function VendorPage() {
     );
 
   // Each cart line must know its vendor, so orders can be split per vendor.
-  const items = [...menu]
-    .map((item) => ({
-      ...item,
-      vendorId: vendor.id,
-      vendorName: vendor.name,
-    }))
-    .sort((a, b) => {
-      if (sortBy === "price") {
-        return a.price - b.price;
-      }
-
-      if (sortBy === "popularity") {
-        return b.popularity - a.popularity;
-      }
-
-      return 0;
-    });
+  const items = menu.map((item) => ({
+    ...item,
+    vendorId: vendor.id,
+    vendorName: vendor.name,
+    vendorOwnerUid: vendor.ownerUid ?? null,
+  }));
 
   return (
     <section>
@@ -50,7 +39,7 @@ function VendorPage() {
         {vendor.location} · {vendor.openHours}
       </p>
       <div style={{ marginBottom: "1rem" }}>
-        <label htmlFor="sortBy">Sort By:</label>
+        <label htmlFor="sortBy">Sort by:</label>
 
         <select
           id="sortBy"

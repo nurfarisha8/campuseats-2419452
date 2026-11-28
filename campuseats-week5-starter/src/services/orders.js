@@ -1,6 +1,7 @@
 import {
   collection,
   doc,
+  getDoc,
   onSnapshot,
   query,
   where,
@@ -11,6 +12,8 @@ import {
 } from "firebase/firestore";
 import { db } from "../firebase.js";
 
+export const STATUSES = ["Received", "Preparing", "Ready", "Collected"];
+
 // One order per vendor in the cart, all in a single batch.
 export async function placeOrders(user, cart, details) {
   const byVendor = new Map();
@@ -18,6 +21,13 @@ export async function placeOrders(user, cart, details) {
     const lines = byVendor.get(line.item.vendorId) ?? [];
     byVendor.set(line.item.vendorId, [...lines, line]);
   }
+
+  const owners = new Map();
+  for (const vendorId of byVendor.keys()) {
+    const snap = await getDoc(doc(db, "vendors", vendorId));
+    owners.set(vendorId, snap.exists() ? (snap.data().ownerUid ?? null) : null);
+  }
+
   const batch = writeBatch(db);
   for (const [vendorId, lines] of byVendor) {
     const ref = doc(collection(db, "orders")); // new document, auto id
@@ -28,6 +38,7 @@ export async function placeOrders(user, cart, details) {
       pickupTime: details.pickupTime,
       vendorId,
       vendorName: lines[0].item.vendorName,
+      vendorOwnerUid: owners.get(vendorId),
       items: lines.map(({ item, qty }) => ({
         itemId: item.id,
         name: item.name,
@@ -72,3 +83,18 @@ export function subscribeToMyOrders(uid, onData, onError) {
     onError,
   );
 }
+
+export function subscribeToVendorOrders(ownerUid, onData, onError) {
+  const q = query(
+    collection(db, "orders"),
+    where("vendorOwnerUid", "==", ownerUid),
+  );
+  return onSnapshot(
+    q,
+    (s) => onData(s.docs.map((d) => ({ id: d.id, ...d.data() }))),
+    onError,
+  );
+}
+
+export const updateOrderStatus = (orderId, status) =>
+  updateDoc(doc(db, "orders", orderId), { status });
